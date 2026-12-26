@@ -6,7 +6,7 @@ Neon Dodge is a compact real-time game built directly inside a standalone Angula
 
 There is no external game engine underneath it. The game simulation and rendering are implemented directly in TypeScript.
 
-> **Run mode:** Neon Dodge currently runs locally as an Angular application. This repository does not currently include a public GitHub Pages deployment workflow.
+**[▶ Play it live](https://kyla-zeit.github.io/angular-neon-dodge/)** — no install needed. Keyboard required (WASD or arrow keys).
 
 ## Game preview
 
@@ -407,6 +407,10 @@ angular-neon-dodge/
 
 Neon Dodge is a portfolio-scale browser arcade game focused on real-time TypeScript logic, Canvas rendering, Angular state management, responsive UI, procedural objects, collision handling, and local browser persistence.
 
-It does not currently include audio, touch controls, online leaderboards, multiplayer, account persistence, a backend game service, or a public deployment workflow.
+It does not currently include audio, touch controls, online leaderboards, multiplayer, account persistence, or a backend game service. It is deployed to GitHub Pages by the workflow in `.github/workflows/deploy.yml`.
+
+## Licence
+
+No licence file is included, so no licence to reuse this code is granted.
 
 Potential extensions include mobile touch controls, difficulty modes, audio/music, particle effects, achievements, additional collectible types, online scoreboards, and a static deployment configuration.
